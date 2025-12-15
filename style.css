@@ -1,0 +1,16 @@
+dl {
+    background-color: #f4f4f4;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+
+dt {
+    font-weight: bold;
+}
+
+dd {
+    margin-bottom: 8px;
+    padding-left: 10px;
+    font-style: italic;
+}
